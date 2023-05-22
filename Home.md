@@ -1,6 +1,6 @@
-Welcome to the Countkiller wiki!
-This will probably never be used
-Next steps:
+Welcome to the Countkiller wiki! \n
+This will probably never be used \n
+Next steps: \n
 * csv converter for less work
 * all places added
 * add more items
